@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Moto Mountain Trial</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="gameRoot" class="game-root">
+    <canvas id="gameCanvas" aria-label="Moto mountain trial game"></canvas>
+
+    <section class="hud" id="hud">
+      <div class="hud-row">
+        <div class="pill"><span>Режим</span><strong id="modeLabel">MENU</strong></div>
+        <div class="pill"><span>Время</span><strong id="timeLabel">00:00.000</strong></div>
+        <div class="pill"><span>Дистанция</span><strong id="distanceLabel">0%</strong></div>
+        <button class="pill button" id="muteButton" type="button" aria-label="Toggle sound">SFX: ON</button>
+      </div>
+      <div class="hint" id="hintLabel">Нажми Enter или тапни экран, чтобы стартовать</div>
+    </section>
+
+    <section class="touch-controls" id="touchControls" aria-label="Touch controls">
+      <div class="left-controls">
+        <button type="button" class="touch-btn" data-action="leanLeft" aria-label="Lean left">
+          <img src="assets/kenney/mobile_controls/Sprites/Style H/Default/dpad_element_west.png" alt="" />
+        </button>
+        <button type="button" class="touch-btn" data-action="leanRight" aria-label="Lean right">
+          <img src="assets/kenney/mobile_controls/Sprites/Style H/Default/dpad_element_east.png" alt="" />
+        </button>
+      </div>
+      <div class="right-controls">
+        <button type="button" class="touch-btn" data-action="brake" aria-label="Brake">
+          <img src="assets/kenney/mobile_controls/Sprites/Style H/Default/button_circle.png" alt="" />
+          <span>BRAKE</span>
+        </button>
+        <button type="button" class="touch-btn" data-action="throttle" aria-label="Throttle">
+          <img src="assets/kenney/mobile_controls/Sprites/Style H/Default/button_bean.png" alt="" />
+          <span>GAS</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="landscape-warning" id="landscapeWarning">
+      Поверни телефон в горизонтальный режим для удобного управления
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
